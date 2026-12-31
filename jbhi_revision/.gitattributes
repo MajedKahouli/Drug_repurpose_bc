@@ -1,0 +1,2 @@
+# Keep byte-pinned source and evidence files unchanged on checkout.
+* -text

@@ -1,0 +1,13 @@
+# Do not commit newly generated reports, caches, or local audit files.
+/offline_report/
+/local_release_audit.json
+__pycache__/
+*.pyc
+/major_revision/00_provenance/
+/major_revision/02_experiments/
+/major_revision/03_results/
+/major_revision/08_cache/
+/major_revision/09_external/
+/major_revision/10_consolidation/
+/data/
+/work/
